@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donations</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+    
+<h2>Record a Donation</h2>
+
+<form id="donationForm">
+    <label for="donorId">Donor ID</label>
+    <input
+        type="text"
+        id="donorId"
+        placeholder="Enter existing Donor MongoDB ID"
+        required
+    >
+<br><br>
+    <label for="hospitalId">Hospital ID</label>
+    <input
+        type="text"
+        id="hospitalId"
+        placeholder="Enter existing Hospital MongoDB ID"
+        required
+    >
+     <br><br>
+    <label for="donationBloodGroup">Blood Group</label>
+    <select id="donationBloodGroup" required>
+        <option value="">Select blood group</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+    </select>
+
+    <br><br>
+
+    <label for="unitsDonated">Units Donated</label>
+    <input
+        type="number"
+        id="unitsDonated"
+        min="1"
+        step="1"
+        placeholder="Enter units"
+        required
+    >
+<br><br>
+    <label for="donationDate">Donation Date</label>
+    <input type="date" id="donationDate">
+<br><br>
+    <button type="submit">Record Donation</button>
+</form>
+<br><br>
+        <h1>Donations</h1>
+
+        <p>Blood donation records</p>
+
+        <hr>
+
+        <button onclick="loadDonations()">
+            Refresh Donations
+        </button>
+
+        <div id="donationContainer">
+            Loading donations...
+        </div>
+
+        <br>
+
+        <a href="dashboard.html">
+            ← Back to Dashboard
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

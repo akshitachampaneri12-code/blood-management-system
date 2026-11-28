@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donors</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <h1>Donors</h1>
+
+        <p>Manage blood donors</p>
+
+        <hr>
+
+        <h2>Add New Donor</h2>
+
+        <form id="donorForm">
+
+            <input
+                type="text"
+                id="donorName"
+                placeholder="Donor Name"
+                required
+            >
+
+            <input
+                type="number"
+                id="donorAge"
+                placeholder="Age"
+                required
+            >
+
+            <input
+                type="text"
+                id="donorGender"
+                placeholder="Gender"
+                required
+            >
+
+            <input
+                type="text"
+                id="donorBloodGroup"
+                placeholder="Blood Group"
+                required
+            >
+
+            <input
+                type="text"
+                id="donorPhone"
+                placeholder="Phone"
+                required
+            >
+
+            <input
+                type="email"
+                id="donorEmail"
+                placeholder="Email"
+            >
+
+            <input
+                type="text"
+                id="donorCity"
+                placeholder="City"
+            >
+
+            <button type="submit">
+                Add Donor
+            </button>
+
+        </form>
+
+        <br>
+
+        <hr>
+
+        <h2>Registered Donors</h2>
+
+        <button onclick="loadDonors()">
+            Refresh Donors
+        </button>
+
+        <div id="donorContainer">
+            Loading donors...
+        </div>
+
+        <br>
+
+        <a href="dashboard.html">
+            ← Back to Dashboard
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

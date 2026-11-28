@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hospitals</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<h2>Add New Hospital</h2>
+
+<form id="hospitalForm">
+
+    <input
+        type="text"
+        id="hospitalName"
+        placeholder="Hospital Name"
+        required
+    >
+
+    <input
+        type="text"
+        id="hospitalAddress"
+        placeholder="Address"
+        required
+    >
+
+    <input
+        type="text"
+        id="hospitalCity"
+        placeholder="City"
+        required
+    >
+
+    <input
+        type="text"
+        id="hospitalPhone"
+        placeholder="Phone"
+        required
+    >
+
+    <input
+        type="email"
+        id="hospitalEmail"
+        placeholder="Email"
+        required
+
+
+    >
+    <input
+    type="text"
+    id="hospitalRegistrationNumber"
+    placeholder="Registration Number"
+    required
+>
+
+
+    <input
+        type="text"
+        id="hospitalContactPerson"
+        placeholder="Contact Person"
+        required
+    >
+
+    <button type="submit">Add Hospital</button>
+
+</form>
+
+    <div class="dashboard">
+
+        <h1>Hospitals</h1>
+
+        <p>Registered hospitals</p>
+
+        <hr>
+
+        <button onclick="loadHospitals()">
+            Refresh Hospitals
+        </button>
+
+        <div id="hospitalContainer">
+            Loading hospitals...
+        </div>
+
+        <br>
+
+        <a href="dashboard.html">
+            ← Back to Dashboard
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
